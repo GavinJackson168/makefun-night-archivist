@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night Archivist — a one-room escape</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #08131f; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+          background: radial-gradient(120% 120% at 50% 18%, #16324a 0%, #08131f 72%); }
+  canvas { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9;
+           box-shadow: 0 24px 80px rgba(0,0,0,.6); border-radius: 6px; background: #102636; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" tabindex="0"
+  aria-label="The Night Archivist escape room game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
